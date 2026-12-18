@@ -202,5 +202,6 @@ Work in progress: only selected parts of the code are published.
 Stefano, 17-year-old maker from Italy. Started late September 2026, about 30 hours of work so far.
 
 - GitHub: (this profile)
+Information and collaborations: info@thexxaixx.uk
 
 This repository is public for viewing and learning only. No part of it (code, 3D models, images, documentation) may be copied, modified, redistributed or used commercially without written permission from the author.
